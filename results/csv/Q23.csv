@@ -1,0 +1,16 @@
+rank,category,revenue,cumulative_pct,categories_needed_for_80pct,total_categories
+1,health_beauty,1255695.13,9.31,18,74
+2,watches_gifts,1198185.21,18.18,18,74
+3,bed_bath_table,1035964.06,25.86,18,74
+4,sports_leisure,979740.92,33.12,18,74
+5,computers_accessories,904322.02,39.82,18,74
+6,furniture_decor,727465.05,45.21,18,74
+7,housewares,626825.80,49.86,18,74
+8,cool_stuff,620770.49,54.46,18,74
+9,auto,586585.73,58.81,18,74
+10,garden_tools,481009.94,62.37,18,74
+11,toys,479808.54,65.93,18,74
+12,baby,410312.20,68.97,18,74
+13,perfumery,396599.31,71.91,18,74
+14,telephony,322342.64,74.29,18,74
+15,office_furniture,273580.70,76.32,18,74

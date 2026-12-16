@@ -1,0 +1,6 @@
+payment_type,payments,orders,total_value,pct_of_value,avg_installments,avg_payment
+credit_card,76795,76505,12542084.19,78.34,3.51,163.32
+boleto,19784,19784,2869361.27,17.92,1.00,145.03
+voucher,5775,3866,379436.87,2.37,1.00,65.70
+debit_card,1529,1528,217989.79,1.36,1.00,142.57
+not_defined,3,3,0.00,0.00,1.00,0.00

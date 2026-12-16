@@ -1,0 +1,16 @@
+customer_state,rank_in_state,category,revenue,pct_of_state_revenue
+MG,1,health_beauty,157433.32,10.01
+MG,2,bed_bath_table,129487.18,8.23
+MG,3,watches_gifts,123473.54,7.85
+PR,1,watches_gifts,59859.04,8.84
+PR,2,sports_leisure,58494.40,8.64
+PR,3,health_beauty,54949.36,8.12
+RJ,1,watches_gifts,183931.50,10.15
+RJ,2,bed_bath_table,147785.43,8.16
+RJ,3,health_beauty,144912.93,8.00
+RS,1,bed_bath_table,60270.74,8.12
+RS,2,furniture_decor,54813.58,7.38
+RS,3,sports_leisure,53596.32,7.22
+SP,1,bed_bath_table,477794.20,9.25
+SP,2,health_beauty,460474.09,8.92
+SP,3,watches_gifts,431119.29,8.35

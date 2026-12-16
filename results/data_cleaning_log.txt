@@ -1,0 +1,54 @@
+Pager usage is off.
+==== PART A: DATA-QUALITY AUDIT ON RAW STAGING DATA ====
+                             issue                              | affected_rows 
+----------------------------------------------------------------+---------------
+ Products with missing category                                 |           610
+ Products whose category has no English translation             |            13
+ Products with missing weight/dimensions                        |             2
+ review_id values reused across different orders                |           827
+ Orders with no order_items (never reached a purchasable state) |           775
+ Orders with no payment record                                  |             1
+ Orders marked delivered but missing customer delivery date     |             8
+ Payments with value = 0                                        |             9
+ Payments with payment_type = not_defined                       |             3
+ Geolocation rows with coordinates outside Brazil               |            42
+ Geolocation rows (raw) vs distinct zip prefixes                |        981148
+(11 rows)
+
+==== PART B: BUILD CLEAN TABLES ====
+BEGIN
+TRUNCATE TABLE
+INSERT 0 99441
+INSERT 0 3095
+INSERT 0 71
+INSERT 0 2
+INSERT 0 32951
+INSERT 0 99441
+INSERT 0 112650
+INSERT 0 103886
+INSERT 0 100000
+INSERT 0 19010
+COMMIT
+==== PART C: ANALYTICS VIEWS ====
+CREATE VIEW
+CREATE VIEW
+==== PART D: RECONCILIATION (staging rows vs clean rows) ====
+                 table_name                  | staging_rows | clean_rows |                status                
+---------------------------------------------+--------------+------------+--------------------------------------
+ customers                                   |        99441 |      99441 | OK
+ sellers                                     |         3095 |       3095 | OK
+ products                                    |        32951 |      32951 | OK
+ orders                                      |        99441 |      99441 | OK
+ order_items                                 |       112650 |     112650 | OK
+ order_payments                              |       103886 |     103886 | OK
+ order_reviews                               |       100000 |     100000 | OK
+ geolocation (rows -> distinct zip prefixes) |      1000163 |      19010 | DIFF (expected only for geolocation)
+(8 rows)
+
+Revenue reconciliation: items price total must equal raw staging total
+ clean_items_revenue | raw_items_revenue | view_items_revenue 
+---------------------+-------------------+--------------------
+         13591643.70 |       13591643.70 |        13591643.70
+(1 row)
+
+ANALYZE

@@ -1,0 +1,7 @@
+segment,customers,pct_of_customers,revenue,pct_of_revenue,avg_spend
+1) Active repeat buyers,1583,1.67,417525.24,3.09,263.76
+2) Lapsed repeat buyers,1304,1.37,332943.19,2.47,255.32
+3) Recent big-spend newcomers,10901,11.48,3864562.99,28.64,354.51
+4) Dormant big spenders,11126,11.71,3942476.98,29.22,354.35
+5) Recent small one-timers,35007,36.86,2493419.13,18.48,71.23
+6) Dormant small one-timers,35062,36.91,2443473.21,18.11,69.69

@@ -1,0 +1,5 @@
+installment_plan,orders,avg_order_value,revenue
+1) Pay in full (1x),47613,100.16,4768903.00
+2) 2-6 installments,38570,132.20,5099063.49
+3) 7-10 installments,11679,301.20,3517723.58
+4) 11+ installments,336,323.14,108575.70

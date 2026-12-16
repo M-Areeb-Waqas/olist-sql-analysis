@@ -1,0 +1,5 @@
+delivery_timeliness,orders,avg_review_score,pct_negative_reviews
+1) On time or early,89936,4.28,9.55
+2) 1-3 days late,1870,3.28,32.41
+3) 4-7 days late,1802,2.09,68.04
+4) 8+ days late,2862,1.69,79.49

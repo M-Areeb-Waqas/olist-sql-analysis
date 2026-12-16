@@ -1,0 +1,4 @@
+customer_type,customers,pct_of_customers,revenue,pct_of_revenue,avg_spend_per_customer
+1 order (one-time),92096,96.96,12743932.31,94.44,138.38
+2 orders,2651,2.79,650963.95,4.82,245.55
+3+ orders,236,0.25,99504.48,0.74,421.63

@@ -1,0 +1,3 @@
+shipping_type,items,avg_freight,avg_delivery_days,pct_late
+Cross-state,70328,23.63,15.0,7.81
+Same state,39861,13.45,7.9,4.45
